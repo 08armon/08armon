@@ -5,7 +5,7 @@ Data analyst focused on public-sector and policy data. I turn messy government a
 ## Projects
 
 - **[Chicago Traffic Crash Analysis](https://github.com/08armon/chicago-traffic-crash-analysis)**: exposure-adjusted analysis of 877,919 crashes, with interactive maps of where risk is highest.
-- **[College Value & Program Growth](https://github.com/08armon/college-value-and-program-growth)** *(in progress)*: which US colleges and programs deliver strong outcomes for what they cost, and which fields of study are growing.
+- **[College Value & Program Growth](https://github.com/08armon/college-value-and-program-growth)**: which US colleges and programs deliver strong outcomes for what they cost, and which fields of study are growing.
 
 **Tools:** Python (pandas, GeoPandas, Plotly), SQL, Jupyter, Git
 
